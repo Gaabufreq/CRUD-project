@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = "https://crud-project-q9kw.onrender.com";
 
 // DOM Elements
 const userForm = document.getElementById("userForm");
@@ -24,7 +24,7 @@ async function fetchUsers() {
         } else {
             console.error("Failed to fetch users:", data.message);
         }
-    } catch (error) {
+    } catch (error) {   
         console.error("Error fetching users:", error);
     }
 }
@@ -160,4 +160,4 @@ function resetForm() {
 cancelBtn.addEventListener("click", resetForm);
 
 // Initial Load
-document.addEventListener("DOMContentLoaded", fetchUsers);
+document.addEventListener("DOMContentLoaded", fetchUsers);  
