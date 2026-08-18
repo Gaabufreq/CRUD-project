@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://crud-project-q9kw.onrender.com";
+const API_BASE_URL = "/api";
 
 // DOM Elements
 const userForm = document.getElementById("userForm");
